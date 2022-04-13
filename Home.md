@@ -1,0 +1,1 @@
+docs [here](https://jokay03j.github.io/embedGenerator/)
